@@ -23,6 +23,17 @@ Na parte de baixo, em “Commit changes”, escreva uma mensagem simples, como: 
 <br>
 <img src="img\Captura de tela 2026-03-26 074742.png" width="500">
 Clique em “Commit changes”. Os arquivos serão enviados para o repositório.
+<br>
+<img src="img/01.png" width="500">
+Clique na pasta que acabou de subir ou no local está escrito o commit que você fez no caso da imagem "commit inicial"
+<br>
+<img src="img/02.png" width="500">
+Localize a imagem que precisa puxar o link e clique com o botão direito 
+<br>
+<img src="img/03.png" width="500">
+Clique em "copiar endereço da imagem" e cole no bling como mostrado na imagem abaixo 
+<br>
+<img src="img/04.png" width="500">
 
 Informações importantes:
 • Limite de tamanho: cada arquivo pode ter até aproximadamente 25MB ao subir pelo site.
